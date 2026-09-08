@@ -1,0 +1,23 @@
+1:"$Sreact.fragment"
+2:I[8387,[],""]
+3:I[1007,[],""]
+4:I[3790,[],"ClientPageRoot"]
+5:I[6437,["673","static/chunks/673-d11688a1d3a1979b.js","974","static/chunks/app/page-07bd10c9c0d475c2.js"],"default"]
+8:I[3809,[],"OutletBoundary"]
+b:I[751,[],"AsyncMetadataOutlet"]
+d:I[3809,[],"ViewportBoundary"]
+f:I[3809,[],"MetadataBoundary"]
+11:I[1254,[],""]
+:HL["/_next/static/media/028c0d39d2e8f589-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/9a22406accfa4b9c.css","style"]
+0:{"P":null,"b":"BAAlVG-TTolbs0wV90DNh","p":"","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/9a22406accfa4b9c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"pl","children":["$","body",null,{"className":"__className_fb8f2c","children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"final-waitlist wrap","children":[["$","span",null,{"className":"brand-square","aria-hidden":"true"}],["$","h1",null,{"children":"404"}],["$","p",null,{"className":"wordmark","children":"together community"}],["$","p",null,{"children":["$","a",null,{"className":"cta mini-cta","href":"/","children":"Zobacz, co budujemy ↓"}]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L4",null,{"Component":"$5","searchParams":{},"params":{},"promises":["$@6","$@7"]}],null,["$","$L8",null,{"children":["$L9","$La",["$","$Lb",null,{"promise":"$@c"}]]}]]}],{},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","KCEXFEGctN0_f2iiC7FuPv",{"children":[["$","$Ld",null,{"children":"$Le"}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],["$","$Lf",null,{"children":"$L10"}]]}],false]],"m":"$undefined","G":["$11","$undefined"],"s":false,"S":true}
+12:"$Sreact.suspense"
+13:I[751,[],"AsyncMetadata"]
+6:{}
+7:{}
+10:["$","div",null,{"hidden":true,"children":["$","$12",null,{"fallback":null,"children":["$","$L13",null,{"promise":"$@14"}]}]}]
+a:null
+e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+9:null
+c:{"metadata":[["$","title","0",{"children":"together community — kursy, sprzedaż i społeczność w jednym miejscu. Wkrótce."}],["$","meta","1",{"name":"description","content":"Kursy, sprzedaż, mailing i społeczność w jednym. Twoje konta, twoje dane. Za darmo u siebie albo u nas."}],["$","link","2",{"rel":"canonical","href":"https://togethercommunity.app/"}],["$","meta","3",{"property":"og:title","content":"together community — kursy, sprzedaż i społeczność w jednym miejscu. Wkrótce."}],["$","meta","4",{"property":"og:description","content":"Kursy, sprzedaż, mailing i społeczność w jednym. Twoje konta, twoje dane. Za darmo u siebie albo u nas."}],["$","meta","5",{"property":"og:url","content":"https://togethercommunity.app/"}],["$","meta","6",{"property":"og:site_name","content":"together community"}],["$","meta","7",{"property":"og:locale","content":"pl_PL"}],["$","meta","8",{"property":"og:image","content":"https://togethercommunity.app/og-image.png"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"together community — kursy, sprzedaż i społeczność w jednym miejscu. Wkrótce."}],["$","meta","12",{"name":"twitter:description","content":"Kursy, sprzedaż, mailing i społeczność w jednym. Twoje konta, twoje dane. Za darmo u siebie albo u nas."}],["$","meta","13",{"name":"twitter:image","content":"https://togethercommunity.app/og-image.png"}]],"error":null,"digest":"$undefined"}
+14:{"metadata":"$c:metadata","error":null,"digest":"$undefined"}
